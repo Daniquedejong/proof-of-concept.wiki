@@ -28,3 +28,30 @@ Er was vandaag geen school, omdat er CSS day was. Ik ben naar school geweest en 
 ## 12-06
 
 Vandaag ben ik verder gegaan met de website en ben ik met de routes begonnen. Dit was erg veel gedoe en best moeilijk met zo'n gesloten API, maar uiteindelijk gelukt.
+
+## 14-06
+
+Op school hadden we vandaag een workshop over zero-state. Hierna hebben we veel moeten schetsen. Ik heb verschillende schetsen gemaakt en deze ook in figma uitgewerkt. Deze schetsen hebben mij geholpen om over een ontwerp na te denken voor mijn website.
+
+## 15-06 
+
+Vandaag hadden we een feedback momentje met de opdrachtgever. Ik heb mijn schetsen laten zien en zij gaven hier feedback op. Dit heb ik ook verwerkt in mijn wiki 'testen'.
+
+## 16-06
+
+Thuis ben ik verder gaan werken aan mijn schetsen van de zero-state en ben ik meer gaan werken aan de schetsen van de website.
+
+## 19-06
+
+Ik had nog wat errors in mijn code nadat ik de routes probeerde te maken. Op school heb ik hier wat hulp bij gehad en uiteindelijk was het gelukt om de errors weg te halen. Ik had het meeste nu gedaan en ben verder gegaan met de styling.
+
+## 21-06 
+
+Uiteindelijk is niet alles helemaal gelukt zoals ik hoopte en heb ik ook na hulp zelf nog veeel aan de code gezeten en dit proberen te fixen, maar ik heb het toch maar moeten laten voor hoe het was. 
+
+## 22-06 
+
+Vandaag zijn we naar de opdrachtgever geweest. We hebben ons werk laten zien en ze waren best tevreden. Ze hebben mij nog wat tips gegeven en vonden het leuk om te zien wat studenten voor andere plannen hebben met hun website. Ze gaven ons nog een kleinigheidje...
+
+<img src='https://github.com/Daniquedejong/proof-of-concept/assets/112856683/940f436e-2dfd-4d03-b6fa-11405bdde6a8' width=30%>
+
